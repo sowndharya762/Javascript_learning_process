@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+/* 1. Class Selector */
+.button{
+    background: blue;
+    color: white;
+}
+
+/* 2. ID Selector */
+#header{
+    background: gray;
+    color: white;
+    padding: 10px;
+}
+
+/* 3. Descendant Selector */
+div p{
+    color: red;
+}
+
+/* 4. Child Selector */
+section > p{
+    font-weight: bold;
+}
+
+/* 5. Adjacent Sibling Selector */
+h2 + p{
+    background: yellow;
+}
+
+/* 6. General Sibling Selector */
+h3 ~ p{
+    font-style: italic;
+}
+
+/* 7. Attribute Selector */
+input[type]{
+    border: 2px solid black;
+}
+
+/* 8. Attribute Value Selector */
+input[type="text"]{
+    background: lightyellow;
+}
+
+/* 9. Starts With (^=) */
+a[href^="https"]{
+    color: green;
+}
+
+/* 10. Contains (*=) */
+a[href*="example"]{
+    text-decoration: underline;
+}
+
+/* 11. Ends With ($=) */
+a[href$=".pdf"]{
+    color: red;
+}
+
+/* 12. Word Match (~=) */
+p[class~="highlight"]{
+    background: yellow;
+}
+
+/* 13. Hyphen Match (|=) */
+p[lang|="en"]{
+    color: blue;
+}
+
+/* 14. Hover */
+a:hover{
+    color: orange;
+}
+
+/* 15. Focus */
+input:focus{
+    outline: 3px solid red;
+}
+
+/* 16. First Child */
+ul li:first-child{
+    color: brown;
+}
+
+/* 17. Last Child */
+ul li:last-child{
+    color: green;
+}
+
+/* 18. Not */
+p:not(.one){
+    border: 1px solid black;
+}
+
+/* 19. Before */
+h1::before{
+    content:"★ ";
+}
+
+/* 20. After */
+h1::after{
+    content:" ☀";
+    color: orange;
+}
+
+/* 21. First Line */
+.longtext::first-line{
+    color:red;
+}
+
+/* 22. First Letter */
+.longtext::first-letter{
+    font-size:30px;
+    color:blue;
+}
+
+/* 23. Placeholder */
+input::placeholder{
+    color:gray;
+}
+
+</style>
+</head>
+<body>
+
+<div id="header">Header Section (ID Selector)</div>
+
+<br>
+
+<button class="button">Click Me</button>
+
+<hr>
+
+<div>
+    <p>Descendant Selector Example</p>
+</div>
+
+<section>
+    <p>Child Selector Example</p>
+</section>
+
+<h2>Heading 2</h2>
+<p>Adjacent Sibling Example</p>
+
+<h3>Heading 3</h3>
+<p>General Sibling 1</p>
+<p>General Sibling 2</p>
+
+<hr>
+
+<input type="text" placeholder="Enter Name">
+
+<br><br>
+
+<a href="https://google.com">HTTPS Link</a><br>
+<a href="https://example.com">Example Link</a><br>
+<a href="notes.pdf">PDF File</a>
+
+<hr>
+
+<p class="highlight test">
+    Word Match Selector Example
+</p>
+
+<p lang="en-US">
+    Hyphen Match Selector Example
+</p>
+
+<hr>
+
+<ul>
+    <li>First Item</li>
+    <li>Middle Item</li>
+    <li>Last Item</li>
+</ul>
+
+<hr>
+
+<p class="one">This paragraph has class one.</p>
+<p>This paragraph matches :not(.one)</p>
+
+<hr>
+
+<h1>Pseudo Elements Example</h1>
+
+<p class="longtext">
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+This paragraph demonstrates first-line and first-letter pseudo-elements.
+</p>
+
+</body>
+</html>

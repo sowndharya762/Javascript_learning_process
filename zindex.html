@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>X Y Z Index Example</title>
+<style>
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#eee;
+}
+/* Parent area */
+.container{
+    width:500px;
+    height:400px;
+    border:3px solid black;
+    position:relative;
+}
+/* Common box style */
+.box{
+    width:150px;
+    height:150px;
+    position:absolute;
+    color:white;
+    font-size:25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+/* X-axis example */
+.box1{
+    background:red;
+    /* X movement */
+    left:50px;  
+    top:100px;
+    /* behind */
+    z-index:1;
+}
+/* Y-axis example */
+.box2{
+    background:blue;
+    /* X movement */
+    left:150px;
+    /* Y movement */
+    top:180px;
+    /* middle layer */
+    z-index:2;
+}
+/* Z-index example */
+.box3{
+    background:green;
+    /* X */
+    left:250px;
+    /* Y */
+    top:120px;
+    /* comes front */
+    z-index:3;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="box box1">
+        X
+    </div>
+    <div class="box box2">
+        Y
+    </div>
+    <div class="box box3">
+        Z-index
+    </div>
+</div>
+</body>
+</html>

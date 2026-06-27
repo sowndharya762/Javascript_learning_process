@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.box{
+    width: 120px;
+    height: 120px;
+    background: tomato;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+/* 1. Translate */
+.translate:hover{
+    transform: translateY(-20px);
+}
+
+/* 2. Scale */
+.scale:hover{
+    transform: scale(1.2);
+}
+
+/* 3. Rotate */
+.rotate:hover{
+    transform: rotate(45deg);
+}
+
+/* 4. Skew */
+.skew:hover{
+    transform: skew(20deg);
+}
+</style>
+</head>
+<body>
+
+<div class="box translate">Translate</div>
+<div class="box scale">Scale</div>
+<div class="box rotate">Rotate</div>
+<div class="box skew">Skew</div>
+
+</body>
+</html>
